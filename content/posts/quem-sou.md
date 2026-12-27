@@ -2,20 +2,24 @@
 title: "Competências e trajetória técnica"
 date: 2026-11-01T13:00:00-03:00
 slug: "quem-sou"
-description: "Formação, competências técnicas, experiências e projetos acadêmicos de Otávio Dias Leite."
-tags: ["formação", "competências", "projetos", "experiência"]
+description: "Minha trajetória entre programação, eletrônica, redes e a decisão de me especializar em segurança da informação."
+tags: ["formação", "programação", "eletrônica", "infosec", "redes"]
 draft: false
 ---
 
-Sou Otávio Dias Leite, técnico em Eletrotécnica pelo Instituto Federal Fluminense (IFF), com trajetória acadêmica em engenharia e computação. Minha base técnica reúne eletrônica, hardware, programação e fundamentos de sistemas.
+Sou Otávio Dias Leite, técnico em Eletrotécnica pelo Instituto Federal Fluminense (IFF). Programação e eletrônica sempre fizeram parte dos meus interesses: desde cedo, gosto de entender como sistemas funcionam, explorar a relação entre hardware e software e transformar ideias em projetos.
 
-## Competências técnicas
+Ao longo dessa trajetória, aprofundei meus conhecimentos em programação, eletrônica, hardware, redes e sistemas. Essa base me levou a uma decisão de carreira: direcionar meus estudos e minha evolução profissional para **Segurança da Informação (InfoSec)**.
 
-- **Redes e telecomunicações:** fundamentos de redes, protocolos, infraestrutura e análise de tráfego.
-- **Linux e sistemas operacionais:** uso de Linux, administração básica, permissões, processos e serviços.
-- **Programação e automação:** lógica de programação, scripts e desenvolvimento backend.
-- **Hardware e eletrônica:** circuitos, microcontroladores, sistemas embarcados e integração entre hardware e software.
-- **Segurança da Informação:** fundamentos de segurança de sistemas e aplicações, práticas em ambientes autorizados.
+Quero unir a visão de quem entende tanto os componentes físicos quanto os sistemas e o código para estudar como tecnologias podem ser protegidas. Meu foco atual é construir uma base sólida em redes, Linux, sistemas operacionais, programação e fundamentos de cibersegurança, evoluindo por meio de laboratórios, projetos e prática em ambientes autorizados.
+
+## Áreas de interesse e estudo
+
+- **Segurança da Informação (InfoSec):** fundamentos de segurança, análise de riscos e proteção de sistemas.
+- **Redes e telecomunicações:** protocolos, infraestrutura, topologias e análise de tráfego.
+- **Linux e sistemas operacionais:** administração, permissões, processos e serviços.
+- **Programação e automação:** lógica, scripts e desenvolvimento de software.
+- **Eletrônica e hardware:** circuitos, microcontroladores, sistemas embarcados e integração entre hardware e software.
 
 ## Formação
 
@@ -31,7 +35,7 @@ Sou Otávio Dias Leite, técnico em Eletrotécnica pelo Instituto Federal Flumin
 
 ## Projetos
 
-Projetos acadêmicos e técnicos em laboratório virtual de redes e telecomunicações, automação com CLP, monitoramento de temperatura e incêndio e construção de uma bobina de Tesla. Os detalhes estão organizados no [portfólio técnico](https://otavio-dias-leite.github.io/portfolio/).
+Meus projetos passam por redes e telecomunicações, automação com CLP, monitoramento eletrônico e experimentos de hardware. Eles representam a base prática que venho construindo e que agora direciono também ao estudo de segurança da informação. Os detalhes estão no [portfólio técnico](https://otavio-dias-leite.github.io/portfolio/).
 
 ## Contato
 
